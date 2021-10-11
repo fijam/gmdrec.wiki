@@ -34,11 +34,11 @@ As it is, not every distribution packages deadbeef. It is packaged for Gentoo an
 
 ### Install beefweb
 
-Download the release from https://github.com/hyperblast/beefweb/releases and extract the *contents* of the archive into `$HOME/.local/lib/deadbeef`
+Download the release from https://github.com/hyperblast/beefweb/releases and extract the *contents* of the archive into `$HOME/.local/lib/deadbeef/`
 
 Launch deadbeef and see if the plugin is there in Settings.
 
 
-You should be all set up now . Launch mdrec.py (you may need to chmod it) and you are good to go.
+You should be all set up now . Launch `./mdrec.py` (you may need to chmod it) and you are good to go.
 
 
