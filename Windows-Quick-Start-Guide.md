@@ -9,12 +9,19 @@ Download and install:
 
 You have received a calibration card with your USB device. For reliable performance you want to update the calibration data in `settings.conf` file in gmdrec installation folder (by default: `C:\Program Files (x86)\gmdrec\settings.conf`)
 
-## Create a playlist and record
+## Recording a new disc
 
 1. Launch Foobar2000 and create the playlist you want to record. 
 2. Connect an audio cable (mini-jack or toslink) between your PC and the Sony recorder.
 3. Connect the USB titler to your PC and the remote connector on the Sony recorder.  
-4. Launch gmdrec and click Start. 
+4. Launch gmdrec and click `Start`. 
+
+## Labeling an existing disc
+
+1. Launch Foobar2000 and create the playlist you want to label. **The number of items on the playlist must match the number of tracks on the MD.**
+2. Connect the USB titler to your PC and the remote connector on the Sony recorder.
+3. Play and pause the first track.
+4. Launch gmdrec and select `label mode`. Click `Start`.
 
 ## Tips and hints
 
