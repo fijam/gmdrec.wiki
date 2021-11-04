@@ -3,7 +3,7 @@
 Download and install:
 1. foobar2000: https://www.foobar2000.org/getfile/foobar2000_v1.6.7.exe
 2. a plugin for foobar2000: https://github.com/hyperblast/beefweb/releases/download/v0.5/foo_beefweb-0.5.fb2k-component
-3. gmdrec: https://github.com/fijam/gmdrec/releases/latest/download/gmdrec-setup-0.2.exe
+3. gmdrec: https://github.com/fijam/gmdrec/releases/latest/download/gmdrec-setup.exe
 
 ## Adjust calibration
 
