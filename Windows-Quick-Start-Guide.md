@@ -7,7 +7,9 @@ Download and install:
 
 ## Adjust calibration
 
-You have received a calibration card with your USB device. For reliable performance you want to update the calibration data in `settings.conf` file in gmdrec installation folder (by default: `C:\Program Files (x86)\gmdrec\settings.conf`)
+You have received a calibration card with your USB device. For reliable performance you need to update the calibration data in `settings.conf` file in gmdrec installation folder (by default: `C:\Program Files (x86)\gmdrec\settings.conf`). Note that this file is currently overwritten by the installer so keep it in mind when updating.
+
+> The digital potentiometers are not created equal. In fact, they come from the factory with a +/- 20% tolerance. That means some parts go all the way up to 60k Ohm while others can only do 40k. Therefore each device is calibrated to make sure it hits the desired values.
 
 ## Recording a new disc
 
