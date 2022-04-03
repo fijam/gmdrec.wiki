@@ -1,5 +1,8 @@
 # The characters being entered are all garbled up
 
+## Contacts
+If the copper pads look dirty you can easily clean them with a pencil eraser.
+
 ## Calibration
 Make sure that the calibration values in `settings.conf` (default location: `C:\Program Files (x86)\gmdrec\settings.conf`) match the calibration card you received with the device. This file can be overwritten when you install a new version of the software so you may need to enter them again. If you lost the card, get in touch with me.
 
