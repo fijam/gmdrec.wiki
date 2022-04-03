@@ -14,6 +14,8 @@ You are going to need:
 
 Follow the schematic here https://github.com/fijam/gmdrec/blob/main/hardware/schematics.pdf
 
+Please note that you will need to solder the DigiPot to the DIP adapter, which may be tricky considering how small this part is. Alternatively, you can use a different 50k Ohm digital potentiometer but you will need to implement it in software yourself!
+
 Assemble the circuit as follows:
 
 ![breadboard-pic](https://i.imgur.com/cR5ICaw.jpg)
