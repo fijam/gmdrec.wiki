@@ -23,11 +23,13 @@ Early firmware:
 *  `a ` if you press `Pause`, next letter would be `a`
 *  `a:` if you press `Pause`, next letter would be `ア`
 
-in this case select `R55 through R900 JPN early FW` from the drop-down menu
+~~in this case select `R55 through R900 JPN early FW` from the drop-down menu~~
+
+This corner case had been removed in a recent refactor. If you are affected by this, please drop me a line.
 
 Late firmware:
 
 * `a ` if you press `Pause`, next letter would be `a`
 * `a:` if you press `Pause`, next letter would be `a`
 
-in this case select `R55 through R900 JPN` from the drop-down menu
+in this case select `R70 through N707 JPN` from the drop-down menu
