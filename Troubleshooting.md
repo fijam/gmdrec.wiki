@@ -1,3 +1,7 @@
+# I'm using an older version of Windows and the app does not launch
+
+Make sure you have https://www.microsoft.com/en-us/download/details.aspx?id=48145 installed
+
 # The characters being entered are all garbled up
 
 ## Contacts
