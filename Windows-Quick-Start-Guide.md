@@ -7,9 +7,11 @@ Download and install:
 
 ## Adjust calibration
 
-If you ordered a Stemma QT version, the calibration data is stored on the device itself. You can skip to the next section.
+If you have the second or third revision of the hardware you can skip this section - the calibration data is saved on the device.
 
-If you bought the original version of gmdrec, you should have received a calibration card with your device. For reliable performance you need to update the calibration data in `settings.conf` file in gmdrec installation folder (by default: `C:\Program Files (x86)\gmdrec\settings.conf`). Gmdrec versions from 0.5 onward will _not_ overwrite this file on installation.
+If you have the original revision of gmdrec you need to enter the calibration data from the calibration card manually.
+
+This data is saved in `settings.conf` file in gmdrec installation folder (by default: `C:\Program Files (x86)\gmdrec\settings.conf`). Gmdrec versions from 0.5 onward will _not_ overwrite this file on installation.
 
 > The digital potentiometers are not created equal. In fact, they come from the factory with a +/- 20% tolerance. That means some parts go all the way up to 60k Ohm while others can only do 40k. Therefore each device is calibrated to make sure it hits the target values.
 
