@@ -2,7 +2,9 @@ gmdrec originally shipped with a 3-pin connector (the LCD data pin was not used)
 
 The StemmaQT version has a solder jumper next to the connector. If you wish to use the titler with MZ-R909/R910/N1 you need to bridge it. 
 
-You can use the original version of gmdrec as well, but you need to use a different connector. I have designed a connector with a 100k Ohm SMD resistor which makes it look like we are using an LCD-equipped remote. Note that when entering the title with the LCD data line pulled down you will not see the letters appear on the main unit's screen, the title track will only appear once it has been fully entered on the 'remote'.
+For the latest revision (3) of gmdrec, the pulldown is applied programmatically when needed.
+
+You can use the original version of gmdrec with R909/R910/N1, but you need to replace the remote connector. I have designed a connector with a 100k Ohm SMD resistor which makes it look like we are using an LCD-equipped remote. Note that when entering the title with the LCD data line pulled down you will not see the letters appear on the main unit's screen, the title track will only appear once it has been fully entered.
 
 ![schematic](https://i.imgur.com/Km3TVR9.png)
 
