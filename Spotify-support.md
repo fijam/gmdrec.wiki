@@ -1,1 +1,0 @@
-Native Spotify support has been retired in favor of the _foo_spotify_ foobar plugin as of version 0.7. Then Spotify pulled the plug on some of their APIs rendering it useless. If you are interested in this feature (as far as I can tell nobody was using the native implementation) open an issue and I'll see what I can do.
