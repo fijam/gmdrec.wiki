@@ -3,9 +3,9 @@
 ### Required arguments
 
 **label**  
-This describes how the tracks should be labelled. %artist% and %title% are substituted with track metadata as seen by foobar (for example, from the ID3v2 tags).
+This describes how the tracks should be labelled. %artist% and %title% are substituted with track metadata as seen by the music player.
 
-The list of available fields can be found here: https://wiki.hydrogenaudio.org/index.php?title=Foobar2000:Title_Formatting_Reference#Remapped_metadata_fields  
+The list of available fields [can be found here](https://wiki.hydrogenaudio.org/index.php?title=Foobar2000:Title_Formatting_Reference#Remapped_metadata_fields). 
 
 **recorder**  
 Here is where you select your recorder model. There are three groups of devices, and each of these can be either the Japanese variant or the export variant (more on that below):
