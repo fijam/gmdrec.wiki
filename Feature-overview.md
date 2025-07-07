@@ -29,7 +29,7 @@ If you want to add a title for the whole disc you can input it here. Note that m
 By default, gmdrec will attempt to transliterate non-latin scripts. As some languages share the same characters (e.g. Japanese and Chinese) you can specify a [two-letter language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) to make it more accurate.
 
 **label_mode**  
-Optionally, you can use gmdrec to label a disc which has been already recorded. Make sure the number of items on the playlist equals the number of tracks on the MD and set the recorder to the first track to be labelled. If you select ERASE, old track names will be deleted before labeling.
+Optionally, you can use gmdrec to label a disc which has been already recorded. Make sure the number of items on the playlist equals the number of tracks on the MD and set the recorder to the first track to be labelled. If you select ERASE, old track names will be deleted before labeling. You can also [label from a file by creating a dummy playlist](https://github.com/fijam/gmdrec/wiki/Label-from-a-file).
 
 **no_tmarks**  
 By default, gmdrec will insert a Track Mark at the end of every track. If there is a period of silence between the tracks the recorder itself will enter another, resulting in duplicates. This option adds 2 seconds of silence between each track and adding track marks is left to the recorder. Recommended for R909/R910/N1.
