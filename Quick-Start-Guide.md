@@ -5,14 +5,19 @@ Download and install:
 2. a plugin for foobar2000: https://github.com/hyperblast/beefweb/releases/download/v0.5/foo_beefweb-0.5.fb2k-component
 3. gmdrec: https://github.com/fijam/gmdrec/releases/latest/download/gmdrec-setup.exe
 
-## Recording a new disc
+## Set up the recorder
+
+1. Make sure the Phrase Book is empty
+2. Make sure synchro-recording is turned _off_.
+
+## Record a new disc
 
 1. Launch Foobar2000 and create the playlist you want to record. 
 2. Connect an audio cable (mini-jack or toslink) between your PC and the Sony recorder.
 3. Connect the USB titler to your PC and the remote connector on the Sony recorder.  
 4. Launch gmdrec and click `Start`. 
 
-## Labeling an existing disc
+## Label an existing disc
 
 1. Launch Foobar2000 and create the playlist you want to label. **The number of items on the playlist must match the number of tracks on the MD.**
 2. Connect the USB titler to your PC and the remote connector on the Sony recorder.
@@ -22,6 +27,4 @@ Download and install:
 ## Tips and hints
 
 * To avoid accidentally recording system sounds you can use the WASAPI plugin https://www.foobar2000.org/components/view/foo_out_wasapi
-
-* Make sure the 'Phrase Book' on the recorder is empty
 
