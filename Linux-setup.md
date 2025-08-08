@@ -14,7 +14,7 @@ Add `blacklist hid_mcp2221` to `/etc/modprobe.d/blacklist.conf`
 
 ### Add udev rule to allow non-root access to the HID Device
 
-By default, only root can access the HID device, for reasons unknown. If you want to run the app as a regular user (and you should), add the following line `SUBSYSTEM=="usb", ATTRS{idVendor}=="04d8", ATTR{idProduct}=="00dd", MODE="0666"` to `/etc/udev/rules.d/99-mcp2221.rules`
+By default, only root can access the HID device, for reasons unknown. If you want to run the app as a regular user (and you should), add the following line `SUBSYSTEMS=="usb", ATTRS{idVendor}=="04d8", ATTRS{idProduct}=="00dd", MODE="0666"` to `/etc/udev/rules.d/99-mcp2221.rules`
 
 ### Clone the repository
 
